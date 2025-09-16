@@ -1,0 +1,71 @@
+@media screen and (max-width: 1400px) {
+    .visual svg {
+        height: 8vw;
+    }
+    .img-card img {
+        max-width: 300px;
+    }
+    
+    .social-card-icon {
+        width: 35px;
+        height: 35px;
+    }
+    .foooter-btm .grid {
+        gap: 30px;
+    }
+}
+
+@media screen and (max-width: 991px){
+    .container {
+        max-width: calc(100% - 40px);
+    }
+    .foooter-btm .grid {
+        grid-template-columns: 1fr 1fr;
+    }
+    .text-with-img .grid {
+        grid-template-columns: 1fr 1fr;
+    }
+    .img-card img {
+        max-width: 220px;
+    }
+    .text-content h4 {
+        font-size: 34px;
+    }
+    .site-footer h2 {
+        font-size: min(110px, 8vw);
+    }
+    .site-footer {
+        padding: 80px 0;
+    }
+    .footer-btns .primary-btn {
+        padding: 15px 40px;
+        font-size: 24px;
+        width: calc(100% / 2 - 10px);
+    }
+    .text-with-img .grid {
+        grid-template-columns: 100%;
+    }
+    .btm-grid > svg {
+        margin-right: 0;
+    }
+    .top-grid h4 {
+        padding-right: 0px;
+    }
+    .text-with-img {
+        padding: 80px 0;
+    }
+}
+
+@media screen and (max-width: 575px){
+    .foooter-btm .grid {
+        grid-template-columns: 100%;
+    }
+    .footer-btns {
+        gap: 20px;
+    }
+    .footer-btns .primary-btn {
+        padding: 15px 20px;
+        font-size: 20px;
+        width: 100%;
+    }
+}
